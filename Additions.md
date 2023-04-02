@@ -26,3 +26,5 @@ console.log(`la solution est ${solution}`)
 (Le programme vous renverra 13)
 
 Les ` ne s'affiche pas,mais pensé à les mettres 
+
+Avant d'utiliser flowamath,vous devez le télécharger et écrire "const InitMath = require('flowamath'); const math = new InitMath();"
